@@ -1,0 +1,7 @@
+# Python-generated files
+__pycache__/
+**/input.txt
+.venv
+
+# Env
+.envrc
